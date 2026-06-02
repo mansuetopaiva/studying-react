@@ -6,11 +6,12 @@ const Events = () => {
     };
 // funçao de renderização
 const renderSomething = (x) => { 
-    if(x) {
-        return <h1>Renderizando isso</h1>
-    } else {
-        return <h1>Também posso renderizar isso</h1>
-    }
+        if(x) {
+                return <h1>Renderizando isso</h1>
+                    } else {
+                            return <h1>Também posso renderizar isso</h1>
+                                }
+                                }
 }
 
     return (
